@@ -34,3 +34,11 @@ and collaborative software development.
 git add README.md
 git commit -m "Add collaboration goals"
 git push -u origin shimaa-contribution
+
+## Our Collaboration Experience
+
+Working together helped us understand how real-world collaboration works.
+
+- Osama worked on documenting the project and managing Git operations.
+- Shimaa contributed by creating and developing her own feature branch.
+- Both contributors practiced sharing changes, resolving merge conflicts, and integrating contributions through Git.
