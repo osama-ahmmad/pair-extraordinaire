@@ -18,3 +18,9 @@ We use Git and GitHub to collaborate:
 
 - Osama Ahmed Gomaa
 - Shimaa
+
+## What We Learned
+
+We learned how to collaborate using Git branches,
+commits, pull requests, and merge conflict resolution.
+
