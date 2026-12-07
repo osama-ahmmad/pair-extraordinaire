@@ -24,3 +24,13 @@ We use Git and GitHub to collaborate:
 We learned how to collaborate using Git branches,
 commits, pull requests, and merge conflict resolution.
 
+Create branches for changes.
+Review code together.
+Merge changes through Pull Requests.
+
+Collaboration Goals
+Our goal is to practice teamwork, Git workflows,
+and collaborative software development.
+git add README.md
+git commit -m "Add collaboration goals"
+git push -u origin shimaa-contribution
