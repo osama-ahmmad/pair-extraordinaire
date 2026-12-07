@@ -42,3 +42,12 @@ Working together helped us understand how real-world collaboration works.
 - Osama worked on documenting the project and managing Git operations.
 - Shimaa contributed by creating and developing her own feature branch.
 - Both contributors practiced sharing changes, resolving merge conflicts, and integrating contributions through Git.
+
+## Lessons from Pair Programming
+
+Through this collaboration, we learned:
+
+- How to organize work using Git branches.
+- How to review and integrate each other's changes.
+- How to resolve merge conflicts.
+- How to collaborate using commits and pull requests.
